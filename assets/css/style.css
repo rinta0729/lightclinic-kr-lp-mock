@@ -65,3 +65,8 @@ html:lang(ko) .hero-intro{word-break:normal;overflow-wrap:normal;text-wrap:wrap}
 @media(min-width:768px) and (max-width:800px){
   .hero h1{font-size:32px}
 }
+
+/* Revision 3d: keep tablet captions on one line below the pen. */
+@media(min-width:768px) and (max-width:1023px){
+  .hero-art figcaption{left:24px;right:24px;font-size:10px;letter-spacing:0;white-space:nowrap}
+}
