@@ -32,7 +32,6 @@ html:lang(ko) .hero-intro{word-break:normal;overflow-wrap:normal;text-wrap:wrap}
 .line-links{display:flex;flex-wrap:wrap;gap:4px 22px;color:var(--deep);font-size:14px;margin-top:8px}
 .reserve-section .line-links{justify-content:center}
 .prescription-limit{margin-top:0;word-break:normal;overflow-wrap:normal}
-.footer-mock{display:block;font-size:10px;margin-top:6px}
 .clinic-name h3{min-width:0}
 .city{flex-shrink:0}
 @media(min-width:768px) and (max-width:1100px){
@@ -54,4 +53,15 @@ html:lang(ko) .hero-intro{word-break:normal;overflow-wrap:normal;text-wrap:wrap}
   html:lang(ko) .mobile-reserve .button-clinic{font-size:9.5px}
   .mobile-reserve .button-action{font-size:13px}
   .mobile-reserve .arrow{display:none}
+}
+
+/* Revision 3: station names wrap only between the two clinic phrases. */
+.hero-points li:first-child{min-width:0;max-width:100%;align-items:flex-start}
+.hero-points li:first-child>.small-icon{margin-top:calc((1em * 1.95 - 19px) / 2)}
+.hero-point-copy{min-width:0;word-break:normal;overflow-wrap:normal;text-wrap:wrap}
+.hero-point-copy .phrase{display:inline-block;white-space:nowrap;word-break:normal;overflow-wrap:normal}
+
+/* Revision 3c: fit the first title line at narrow tablet widths. */
+@media(min-width:768px) and (max-width:800px){
+  .hero h1{font-size:32px}
 }
